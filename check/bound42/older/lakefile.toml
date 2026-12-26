@@ -1,0 +1,11 @@
+name = "write11"
+defaultTargets = ["write11"]
+
+[[lean_lib]]
+name = "Gen"
+roots = ["Sym", "GenM", "GenA", "GenT"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_exe]]
+name = "write11"
+root = "Write"
