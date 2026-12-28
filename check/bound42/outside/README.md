@@ -32,10 +32,10 @@ python3 second_count.py outside.tsv ../pieces.tsv
 | part | `whole`, or what the formula says in addition: `+2210` used, `-2210` unused. `C>=5`: at least 5 names of the cup group are used. `A>=7`: at least 7 names of the cap group. `+3111` is a name outside the 18 |
 | author | the author whose system made the run |
 | encoding | `same formula`: the whole formula with the hash `sha256` in [pieces.tsv](../pieces.tsv). The first run often solved only a part of its clauses. `subset of its clauses`: some of its clauses and the same unit clauses. `own encoding`: a formula by a program of the author. The rows of this kind by Mack Grenfell in the group 43 are an exception, see below |
-| sha256 | the hash of the formula that was solved. Where the author gave only the first 16 digits, only these |
+| sha256 | the hash of the formula that was solved. For 64 rows by Josh McStay only the first 16 digits are known. The other rows alone already cover all cases |
 | steps | the number of steps that the replay accepted |
 | checker | the program that replayed the certificate: [es7.py](../../es7.py), or a program of the author in C++ |
-| evidence | `table`: the author gave hash and steps for this formula. `statement`: the author only wrote that it was refuted and replayed. Then hash and steps are empty, or steps is the sum over all parts |
+| evidence | `table`: the author gave hash and steps for this formula. `statement`: the author only wrote that it was refuted and replayed. Then hash and steps are empty, or steps is the sum over all parts. No row of this kind is left |
 
 ## The two cuts of the group 43
 
@@ -57,7 +57,8 @@ Example: if exactly 1100, 2000, 1110, 3000, 3100 are unused, this case belongs t
 - **One more encoding by Mack Grenfell in the group 43.** The rows with this name and `own encoding` in this group are runs of [James Robert Brisbourne's programs](../second/brisbourne), with the unit clauses of the cut `largest`. The programs are Brisbourne's, the runs and the replays are Grenfell's. The formulas belong to Brisbourne's encoding. Only in the group 45 did Grenfell's system write an encoding of its own.
 - **That each row could be checked alone.** For `subset of its clauses` the hash was recomputed from the clause lists of this folder when the table was made, for all but a few rows, whose lists of clauses are not here. For the own encodings the columns `missing`, `cut` and `open` come from the programs and texts of the authors. For 46 of James Robert Brisbourne's rows, 36 of them in the group 43, the formula was written again with the programs of that encoding, and the hashes are equal. The other rows rest on the same rule in these programs. For Leo Ubbiali's first rows the cut follows from the parts of position 2182, and for the later ones from their tables, for Josh McStay's rows only from a description of the cut by the author's system.
 - **The 153 rows of the group 45 by Mack Grenfell** count only together. If one of them is missing, both counters use none of them. They say that there are no 27 points of the kind in question of which at least 18 are small. This settles the weight 45, but the rows do not belong to single pieces. Their names are given here after the exchange of the two coordinates, as in the other rows. The program and the argument are in [second/grenfell](../second/grenfell/README.md).
-- `count.py` counts the rows with `statement` in a column of their own. `second_count.py` leaves out these two rows and an empty part at position 3365, which says that 3300 is unused although the piece says that it is used. Nothing depends on these three rows.
+- `count.py` would count rows with `statement` in a column of their own. `second_count.py` leaves out an empty part at position 3365, which says that 3300 is unused although the piece says that it is used. Nothing depends on this row.
+- **Changed on 28 December 2026:** five rows were run again by their authors' systems and now have full hashes. These are the rows of Josh McStay at the positions 3616, 3872 and 3876, which had 16 digits, and the rows of Leo Ubbiali at the positions 1 and 11, which had no hash. The new formulas are other selections of clauses, so hashes and steps differ from those of the first runs. Both counters were run again and find no hole.
 - The eleven older formulas are not in these tables.
 
 ## The first family, the weight 47 and the bound 25

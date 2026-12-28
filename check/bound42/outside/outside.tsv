@@ -2,7 +2,7 @@ position	group	missing	cut	open	part	author	encoding	sha256	steps	checker	eviden
 0	43	2100,3000,2110,3210	smallest	3300,3220,3310,3320,3330	whole	James Robert Brisbourne	own encoding	891b4cef129f07d987f2f852aabb23b99adf431a218f2425c1ad7a8369cbd6a5	10853899	es7.py	table
 0	43	2100,3000,2110,3210	largest	1100,2000,1110	whole	Mack Grenfell	subset of its clauses	b7557c4a4213b3983c173ea413fd1725a426ac93d0463bb8acad5be127425c16	45130	own C++ and es7.py	table
 1	44	2100,2210,2220	all fixed	-	whole	James Robert Brisbourne	own encoding	d0f6cc2b7d41b4c597219286c8b54f0c6bb9e60921b68c8ca9afcbfa09c06c91	8172303	es7.py	table
-1	44	2100,2210,2220	all fixed	-	whole	Leo Ubbiali	own encoding			es7.py	statement
+1	44	2100,2210,2220	all fixed	-	whole	Leo Ubbiali	own encoding	d955b3674018dfe3981028a2865b90b318986518559455cea62c3ed4d1a414f9	51270	es7.py	table
 1	44	2100,2210,2220	all fixed	-	whole	Mack Grenfell	same formula	ec9a16c800240b2976d22604c3206f996fc8d18a53e00a17aba6020b1552cfc6	144581	own C++ and es7.py	table
 2	43	1100,2000,3110,3220	all fixed	-	whole	Dave Askey	same formula	5a337ca84ec5fb64d60eea8cbc463b9ed856f6d739495a2477749f6bb0563532	16213	own C++	table
 2	43	1100,2000,3110,3220	smallest	3310,3320,3330	whole	James Robert Brisbourne	own encoding	121661262ebe54d4df86d6553f421b310a87a44eaeb6621d89c8516c906897a4	1282	es7.py	table
@@ -25,7 +25,7 @@ position	group	missing	cut	open	part	author	encoding	sha256	steps	checker	eviden
 10	43	2100,3100,3110,3320	largest	1100,2000,1110	whole	Dave Askey	same formula	e57e50139a4089de64b74485ed2039c3748104ea3502ee1be216b1feec33e401	8679619	own C++	table
 10	43	2100,3100,3110,3320	smallest	3330	whole	James Robert Brisbourne	own encoding	e84dbde65ce0f8613ca1cddfa1e1e973f87a923f715f0ca215d48cf6fd3e3d66	6944946	es7.py	table
 11	45	2200,3210	all fixed	-	whole	James Robert Brisbourne	own encoding	b3b8315c0d4c64242333b0d814cf12d8014d566ce97b394a718a6248e70d5313	6661594	es7.py	table
-11	45	2200,3210	all fixed	-	whole	Leo Ubbiali	own encoding			es7.py	statement
+11	45	2200,3210	all fixed	-	whole	Leo Ubbiali	own encoding	1bcc21e9deb2d68944bfd960c5432aa933310ddbec409a8ef72660fb36c36368	16139	es7.py	table
 11	45	2200,3210	all fixed	-	whole	Mack Grenfell	own encoding	1568c570b3b0316a2103e3e9fb0118f433dc9266143e1f263ef567b4c525bc2b	227999	own C++ and es7.py	table
 12	44	3110,3310,3330	all fixed	-	whole	James Robert Brisbourne	own encoding	586af6d2d9b02fcfff55ffac6b0a30111e749a4ee1d01ac6801a578bc2e6988e	7248560	es7.py	table
 12	44	3110,3310,3330	all fixed	-	whole	Mack Grenfell	subset of its clauses	cd7b3ffc8516e2d68d4c4204c03a05c76ca625c6c4d0adcd39111ea33edd045d	170255	own C++ and es7.py	table
@@ -5595,7 +5595,7 @@ position	group	missing	cut	open	part	author	encoding	sha256	steps	checker	eviden
 3614	43	2000,1110,2200,2210	largest	1100	whole	James Robert Brisbourne	own encoding	68871531d77cc57d13cc4fbb5bfa7a9d5097b64adeb0293cffdcddc89f93674e	306597	es7.py	table
 3614	43	2000,1110,2200,2210	smallest	3110,3200,2220,3210,3300,3220,3310,3320,3330	whole	James Robert Brisbourne	own encoding	f2efbfc2430736cb0d0542e2c1f1ab1798b4dc73344a66c86b06a900e0e81830	1186055	es7.py	table
 3615	43	2200,3200,3210,3310	largest	1100,2000,1110,2100,3000,2110	whole	Mack Grenfell	subset of its clauses	c40fc1667158714e1ea202330287ce0d6c1ff3d493ba4bb66da018602ed88339	1552749	es7.py	table
-3616	43	1100,2200,3300,3220	smallest	3310,3320,3330	whole	Josh McStay	own encoding	fcf4d4bd40b5cdd4	407874	es7.py	table
+3616	43	1100,2200,3300,3220	smallest	3310,3320,3330	whole	Josh McStay	own encoding	2b0aa1d5efe6f5b03f237fec4ab6ab27729fa32cf2f951749f480f84a5db32e1	274068	es7.py	table
 3617	43	2110,2200,2220,3210	largest	1100,2000,1110,2100,3000	whole	Mack Grenfell	subset of its clauses	6d241f9175ae980e7a4bc1bc6a8c6108b2d6b8f76d6d71c7b392cdac516881c6	1352105	es7.py	table
 3618	43	2000,3000,2220,3310	smallest	3320,3330	whole	James Robert Brisbourne	own encoding	dc575ef42cdc31affa60f8c3d698007aa6b56a57a22c1ed873720ccc3c2dff06	428399	es7.py	table
 3618	43	2000,3000,2220,3310	largest	1100	whole	Mack Grenfell	subset of its clauses	3d151446f1b9c02ff76c7eb390618f84bf536971adadbad74aec171df28ed904	712608	es7.py	table
@@ -6178,7 +6178,7 @@ position	group	missing	cut	open	part	author	encoding	sha256	steps	checker	eviden
 3869	45	3110,3330	all fixed	-	whole	Mack Grenfell	own encoding	4e0d934db97ef366d7d2d1efb18e6d2b57a130b7099ae2f88d855ec410e754ff	133117	own C++ and es7.py	table
 3870	43	1100,3100,3200,3210	all fixed	-	whole	Mack Grenfell	subset of its clauses	f0fa815383ae839879e96ab3d7fefe3d80c5c890e6d6e90f301f011eebbf7a43	114968	own C++ and es7.py	table
 3871	43	3100,3300,3220,3330	largest	1100,2000,1110,2100,3000,2110,2200	whole	Mack Grenfell	subset of its clauses	d2746b25a50cb2cb7c26431ce35fd91966348567da1cce8e819dc65236a17ef0	2104845	es7.py	table
-3872	43	1100,2200,3100,3210	smallest	3300,3220,3310,3320,3330	whole	Josh McStay	own encoding	a87253377c2f6977	1850265	es7.py	table
+3872	43	1100,2200,3100,3210	smallest	3300,3220,3310,3320,3330	whole	Josh McStay	own encoding	eec94f6362c52384740c5566289774899cb887a3c729dffc9f755a73dd4c61de	914363	es7.py	table
 3873	43	2210,3300,3220,3330	largest	1100,2000,1110,2100,3000,2110,2200,3100	+4220 +4320 +4330	Dave Askey	subset of its clauses	19e5c7fc7180e3566961715e6ddbca8d4710b13bf4ad48d93054b9a9c6ea0767	780746	own C++	table
 3873	43	2210,3300,3220,3330	largest	1100,2000,1110,2100,3000,2110,2200,3100	+4220 +4320 -4330	Dave Askey	subset of its clauses	45277c7a5defd2121348bfb8a2729ebc6456ef2bf28b10b21710f507177cdbb7	1066276	own C++	table
 3873	43	2210,3300,3220,3330	largest	1100,2000,1110,2100,3000,2110,2200,3100	+4220 -4320 +4330	Dave Askey	subset of its clauses	0cb975ee59a3ce167b1f7541411e3d3625aa389a457f01568d585a128a6adf0c	1344410	own C++	table
@@ -6198,7 +6198,7 @@ position	group	missing	cut	open	part	author	encoding	sha256	steps	checker	eviden
 3873	43	2210,3300,3220,3330	all fixed	-	whole	Leo Ubbiali	own encoding	1d28eda31db460b903a00b126bace416417688ef2fec6593ba7770280ed41cb2	283897	es7.py	table
 3874	43	1100,3000,3210,3330	all fixed	-	whole	James Robert Brisbourne	own encoding	3a5b4c2da73a763e3e51991fc262dda81b8c42ed2c0939656c84f4110626f99a	327929	es7.py	table
 3875	44	1100,3210,3330	all fixed	-	whole	Mack Grenfell	subset of its clauses	0bcaca709c7cc2565795892e12a2aa7d10c030a037850a0f6c8f5acfa914c23c	733168	es7.py	table
-3876	43	1100,3110,3300,3330	all fixed	-	whole	Josh McStay	own encoding	35a998c498c5d43a	81901	es7.py	table
+3876	43	1100,3110,3300,3330	all fixed	-	whole	Josh McStay	own encoding	10c106b8c2b069566b4756afaa1b39fd9f4f460aea86e4b7db53d7935357d856	74451	es7.py	table
 3877	43	2000,1110,2100,3200	smallest	2220,3210,3300,3220,3310,3320,3330	whole	James Robert Brisbourne	own encoding	0ceb980fecc5cd6ce93e4ebe13d0b9b48041f805fcbae5e325588820602f7f87	593567	es7.py	table
 3878	43	1110,3200,2220,3330	all fixed	-	whole	Josh McStay	own encoding	c6c157b459df33b0	84856	es7.py	table
 3878	43	1110,3200,2220,3330	largest	1100,2000	+4220 +4320 +4330	Leo Ubbiali	own encoding	52cc6836c0304e40971f8a90230f85c047b43538cdf0fe69aeea83d96b796409	7197	es7.py	table
